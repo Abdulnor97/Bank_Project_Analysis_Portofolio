@@ -1,0 +1,3 @@
+ CREATE DATABASE bank;
+
+-- DROP DATABASE IF EXISTS bank;
